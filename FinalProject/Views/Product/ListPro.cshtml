@@ -1,0 +1,22 @@
+﻿@model FinalProject.Models.ProductHomeViewModel
+@{
+    ViewData["Title"] = "Danh mục sản phẩm";
+}
+
+<div class="text-left" style="margin-bottom: 30px; margin-top: 20px;">
+    <h3 style="color: #152440; font-weight: 700; text-transform: uppercase; border-left: 5px solid #d70018; padding-left: 15px; letter-spacing: 1px;">
+         Sản phẩm mới trong mục này
+    </h3>
+</div>
+
+@await Html.PartialAsync("_ProductView", Model.NewProducts)
+
+<div style="margin: 40px 0; border-top: 1px dashed #ddd;"></div>
+
+<div class="text-left" style="margin-bottom: 30px;">
+    <h3 style="color: #152440; font-weight: 700; text-transform: uppercase; border-left: 5px solid #333; padding-left: 15px; letter-spacing: 1px;">
+         Tất cả sản phẩm trong mục này
+    </h3>
+</div>
+
+@await Html.PartialAsync("_ProductView", Model.AllProducts)

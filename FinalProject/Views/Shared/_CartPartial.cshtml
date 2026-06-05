@@ -1,0 +1,30 @@
+﻿@using Microsoft.AspNetCore.Http
+@using Newtonsoft.Json
+@using FinalProject.Models
+@using FinalProject.Controllers
+
+@inject IHttpContextAccessor HttpContextAccessor
+
+@{
+
+    var session = HttpContextAccessor.HttpContext.Session;
+    string jsoncart = session.GetString(ProductController.CARTKEY);
+
+
+    int count = 0;
+
+
+    if (jsoncart != null)
+    {
+        var cart = JsonConvert.DeserializeObject<List<OrderProduct>>(jsoncart);
+        count = cart.Count;
+    }
+}
+
+<li class="nav-item">
+    <a class="nav-link text-dark" asp-route="cart">
+        <i class="fa fa-shopping-cart"></i>
+
+        Shopping Cart (@count)
+    </a>
+</li>

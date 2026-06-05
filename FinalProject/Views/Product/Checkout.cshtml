@@ -1,0 +1,109 @@
+﻿@model FinalProject.Models.CheckoutViewModel
+
+@{
+    ViewData["Title"] = "Xác nhận đơn hàng";
+}
+
+<div class="rectange text-left">
+
+    <div class="row mb-4">
+        <div class="col-md-12 text-center" style="margin-bottom: 20px;">
+            <h3 class="rectange_title" style="text-align: center; border: none;">XÁC NHẬN ĐƠN HÀNG</h3>
+            <p class="rectange_text text-muted">Vui lòng kiểm tra lại thông tin bên dưới</p>
+        </div>
+    </div>
+
+    <h4 style="font-weight: 700; margin-bottom: 15px; color: #09294c;">1. Thông tin người nhận</h4>
+    <div class="row" style="margin-bottom: 30px;">
+        <div class="col-md-6">
+            <div class="form-group">
+                <label class="rectange_text" style="margin-bottom: 0;">Họ và tên:</label>
+                <p style="font-weight: bold; color: #333; font-size: 16px;">@Model.FullName</p>
+            </div>
+            <div class="form-group">
+                <label class="rectange_text" style="margin-bottom: 0;">Số điện thoại:</label>
+                <p style="font-weight: bold; color: #333; font-size: 16px;">@Model.PhoneNumber</p>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="form-group">
+                <label class="rectange_text" style="margin-bottom: 0;">Địa chỉ nhận hàng:</label>
+                <p style="font-weight: bold; color: #333; font-size: 16px;">@Model.Address</p>
+            </div>
+            <div class="form-group">
+                <label class="rectange_text" style="margin-bottom: 0;">Email:</label>
+                <p style="font-weight: bold; color: #333; font-size: 16px;">(Chưa cập nhật)</p>
+            </div>
+        </div>
+    </div>
+
+    <hr style="border-top: 1px solid #eee; margin: 20px 0;">
+
+    <h4 style="font-weight: 700; margin-bottom: 15px; color: #09294c;">2. Chi tiết đơn hàng</h4>
+
+    <div class="table-responsive">
+        <table class="table" style="margin-bottom: 0;">
+            <thead>
+                <tr style="color: #607086; font-size: 14px;">
+                    <th style="border-top: none;">Sản phẩm</th>
+                    <th style="border-top: none;" class="text-center">SL</th>
+                    <th style="border-top: none;" class="text-right">Đơn giá</th>
+                    <th style="border-top: none;" class="text-right">Thành tiền</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model.CartItems != null && Model.CartItems.Any())
+                {
+                    foreach (var item in Model.CartItems)
+                    {
+                        <tr>
+                            <td style="vertical-align: middle;">
+                                <div style="display: flex; align-items: center;">
+                                    <img src="@item.Product?.ImageUrl" alt="@item.Product?.Name" style="width: 40px; height: 40px; margin-right: 10px; border-radius: 3px;" />
+                                    <span style="font-weight: 600; color: #333;">@item.Product?.Name</span>
+                                </div>
+                            </td>
+                            <td class="text-center" style="vertical-align: middle;">@item.Quantity</td>
+                            <td class="text-right" style="vertical-align: middle;">@((item.Price ?? 0).ToString("n0"))</td>
+                            <td class="text-right" style="vertical-align: middle; font-weight: bold;">
+                                @(((item.Quantity ?? 0) * (item.Price ?? 0)).ToString("n0"))
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="4" class="text-center">Giỏ hàng trống</td>
+                    </tr>
+                }
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3" class="text-right" style="padding-top: 20px;">Tạm tính:</td>
+                    <td class="text-right" style="padding-top: 20px;">@Model.TotalPrice.ToString("n0") ₫</td>
+                </tr>
+                <tr>
+                    <td colspan="3" class="text-right" style="border: none;">Phí vận chuyển:</td>
+                    <td class="text-right" style="border: none; color: #1d99ff;">Miễn phí</td>
+                </tr>
+                <tr style="font-size: 18px;">
+                    <td colspan="3" class="text-right" style="border: none; font-weight: 700; color: #09294c;">Tổng cộng:</td>
+                    <td class="text-right" style="border: none; font-weight: 700; color: #09294c;">@Model.TotalPrice.ToString("n0") ₫</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+
+    <div style="margin-top: 30px;">
+        <form method="post" action="/placeorder">
+            <button type="submit" class="btn btn-primary btn-block" style="padding: 15px; font-weight: bold; text-transform: uppercase; font-size: 16px; border-radius: 2px;">
+                Đặt hàng ngay
+            </button>
+        </form>
+        <div class="text-center mt-3">
+            <a href="/" style="color: #607086; text-decoration: underline; font-size: 14px;">Quay lại mua sắm</a>
+        </div>
+    </div>
+
+</div>

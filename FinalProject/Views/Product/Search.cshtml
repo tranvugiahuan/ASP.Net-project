@@ -1,0 +1,24 @@
+ @model List<FinalProject.Models.Product>
+@{
+    ViewData["Title"] = "Search Results";
+}
+
+<div class="row">
+    <div class="col-md-12">
+        
+        <div class="row cat-pd">
+            @if (Model != null && Model.Count > 0)
+            {
+                <p class="text-center">Found @Model.Count product(s) for your search.</p>
+                @Html.Partial("_ProductView", Model)
+            }
+            else
+            {
+                <div class="text-center">
+                    <p>No products found matching your keyword. Please try again with a different name.</p>
+                    <a href="/" class="btn btn-default" style="margin-top: 20px;">Back to Home</a>
+                </div>
+            }
+        </div>
+    </div>
+</div>

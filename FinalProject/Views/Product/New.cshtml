@@ -1,0 +1,23 @@
+@model List<FinalProject.Models.Product>
+@{
+    ViewData["Title"] = "New Products";
+}
+
+<div class="row">
+    <div class="col-md-12">
+        <h2 class="text-center" style="margin-bottom: 20px; color: #d70018; font-weight: bold;">NEW PRODUCTS</h2>
+        <div class="row cat-pd">
+            @if (Model != null && Model.Count > 0)
+            {
+                @Html.Partial("_ProductView", Model)
+            }
+            else
+            {
+                <div class="text-center">
+                    <p>Stay tuned! Our collection of new products is coming soon.</p>
+                    <a href="/" class="btn btn-default" style="margin-top: 20px;">Back to Home</a>
+                </div>
+            }
+        </div>
+    </div>
+</div>

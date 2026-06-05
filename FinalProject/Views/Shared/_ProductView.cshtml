@@ -1,0 +1,85 @@
+﻿@model List<FinalProject.Models.Product>
+
+@if (Model != null && Model.Count > 0)
+{
+    @for (int i = 0; i < Model.Count; i += 3)
+    {
+        var main = Model[i];
+
+        <div class="big-box">
+            <div class="big-img-box">
+                <a asp-controller="Product" asp-action="Detail" asp-route-id="@main.Id">
+                    <img src="/@main.ImageUrl" alt="@main.Name" class="img-responsive" />
+                </a>
+            </div>
+            <div class="big-dit-b clearfix">
+                <div class="col-md-6">
+                    <div class="left-big">
+                        <h3>@main.Name</h3>
+                        <p>By <span>@main.Description</span></p>
+                        <div class="prod-btn">
+                            <a asp-route="addcart" asp-route-productid="@main.Id">
+                                <i class="fa fa-cart-plus" aria-hidden="true"></i> Add to cart
+                            </a>
+
+                            <a href="#"><i class="fa fa-thumbs-up"></i> Like this</a>
+                            <p>23 likes</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="right-big-b">
+                        <div class="tight-btn-b clearfix">
+                            <a class="view-btn" asp-controller="Product" asp-action="Detail" asp-route-id="@main.Id">View</a>
+                            <a href="#">$@((main.Price ?? 0).ToString("n0"))</a>
+                        </div>
+                        <div class="like-list">
+                            <ul>
+                                <li><div class="im-b"><i class="fa fa-ellipsis-h" aria-hidden="true"></i></div></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        int start = i + 1;
+        int end = Math.Min(i + 3, Model.Count);
+
+        <div class="row cat-pd">
+            @for (int j = start; j < end; j++)
+            {
+                var p = Model[j];
+                <div class="col-md-6 col-sm-6">
+                    <div class="small-box-c">
+                        <div class="small-img-b">
+                            <a asp-controller="Product" asp-action="Detail" asp-route-id="@p.Id">
+                                <img src="/@p.ImageUrl" alt="@p.Name" class="img-responsive" />
+                            </a>
+                        </div>
+                        <div class="dit-t clearfix">
+                            <div class="left-ti">
+                                <h4>@p.Name</h4>
+                                <p>By <span>@p.Description</span></p>
+                            </div>
+                            <a href="#" tabindex="0">$@((p.Price ?? 0).ToString("n0"))</a>
+                        </div>
+                        <div class="prod-btn">
+                            <a asp-route="addcart" asp-route-productid="@p.Id">
+                                <i class="fa fa-cart-plus" aria-hidden="true"></i> Add to cart
+                            </a>
+
+                            <a href="#"><i class="fa fa-thumbs-up"></i> Like this</a>
+                            <p>23 likes</p>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+}
+else
+{
+    <p>No products available.</p>
+}

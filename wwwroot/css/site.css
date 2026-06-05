@@ -1,0 +1,11 @@
+/* lower the subcategory stacking or raise the product */
+.subcategory {
+  position: relative; /* remove absolute if possible */
+  z-index: 1;
+  
+}
+
+.product-detail {
+  position: relative;
+  z-index: 2;
+}

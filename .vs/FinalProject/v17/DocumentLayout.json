@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\HSU\\phatTrienWeb\\FinalProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|d:\\hsu\\phattrienweb\\finalproject\\finalproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|d:\\hsu\\phattrienweb\\finalproject\\finalproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|d:\\hsu\\phattrienweb\\finalproject\\finalproject\\components\\categoryviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\components\\categoryviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|d:\\hsu\\phattrienweb\\finalproject\\finalproject\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|d:\\hsu\\phattrienweb\\finalproject\\finalproject\\views\\shared\\components\\category\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\shared\\components\\category\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|d:\\hsu\\phattrienweb\\finalproject\\finalproject\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|d:\\hsu\\phattrienweb\\finalproject\\finalproject\\views\\product\\ordersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\product\\ordersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|d:\\hsu\\phattrienweb\\finalproject\\finalproject\\views\\product\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40F3E436-CE3C-42A6-ABB0-C72401D32729}|FinalProject\\FinalProject.csproj|solutionrelative:finalproject\\views\\product\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAcBAAAAAAAAAAAewBwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T09:58:05.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryViewComponent.cs",
+              "DocumentMoniker": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Components\\CategoryViewComponent.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Components\\CategoryViewComponent.cs",
+              "ToolTip": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Components\\CategoryViewComponent.cs",
+              "RelativeToolTip": "FinalProject\\Components\\CategoryViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:57:12.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "ToolTip": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T09:56:46.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:54:51.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:54:24.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Product\\Index.cshtml",
+              "ToolTip": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T09:53:58.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Views\\Product\\Search.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Product\\Search.cshtml",
+              "ToolTip": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Views\\Product\\Search.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Product\\Search.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T09:53:04.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderSuccess.cshtml",
+              "DocumentMoniker": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Views\\Product\\OrderSuccess.cshtml",
+              "RelativeDocumentMoniker": "FinalProject\\Views\\Product\\OrderSuccess.cshtml",
+              "ToolTip": "D:\\HSU\\phatTrienWeb\\FinalProject\\FinalProject\\Views\\Product\\OrderSuccess.cshtml",
+              "RelativeToolTip": "FinalProject\\Views\\Product\\OrderSuccess.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T09:52:57.028Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

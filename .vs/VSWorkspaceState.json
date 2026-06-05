@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\FinalProject",
+    "\\FinalProject\\Areas",
+    "\\FinalProject\\Areas\\Admin",
+    "\\FinalProject\\Areas\\Admin\\Views",
+    "\\FinalProject\\Areas\\Admin\\Views\\Products",
+    "\\FinalProject\\Views",
+    "\\FinalProject\\Views\\User",
+    "\\Views",
+    "\\Views\\Shared"
+  ],
+  "SelectedNode": "\\FinalProject\\Views\\Shared\\_LoginPartial.cshtml",
+  "PreviewInSolutionExplorer": false
+}

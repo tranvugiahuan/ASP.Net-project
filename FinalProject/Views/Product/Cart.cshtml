@@ -1,0 +1,130 @@
+﻿@model List<FinalProject.Models.OrderProduct>
+
+@{
+    ViewData["Title"] = "Shopping Cart";
+}
+
+<h2 class="mb-4">SHOPPING CART</h2>
+
+@if (Model == null || Model.Count == 0)
+{
+    <div class="alert alert-warning">
+        Giỏ hàng của bạn đang trống.
+        <a asp-controller="Product" asp-action="Index">Mua sắm ngay</a>
+    </div>
+    return;
+}
+
+<div class="row">
+    <!-- LEFT CART TABLE -->
+    <div class="col-md-8">
+        <table class="table table-bordered">
+            <thead class="thead-light">
+                <tr>
+                    <th>Ảnh</th>
+                    <th>Sản phẩm</th>
+                    <th>Giá</th>
+                    <th style="width:150px">Số lượng</th>
+                    <th>Tạm tính</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    double price = item.Price ?? 0;
+                    int qty = item.Quantity ?? 1;
+                    double subtotal = qty * price;
+
+                    <tr>
+                        <td>
+                            <img src="@item.Product?.ImageUrl" width="80" class="img-thumbnail" />
+                        </td>
+                        <td>@item.Product?.Name</td>
+                        <td>@price.ToString("n0")</td>
+
+                        <td>
+                            <div class="input-group">
+                                <button class="btn btn-outline-secondary btn-minus" data-id="@item.ProductId">−</button>
+                                <input type="number" class="form-control text-center qty-input"
+                                       value="@qty" min="1" id="qty-@item.ProductId">
+                                <button class="btn btn-outline-secondary btn-plus" data-id="@item.ProductId">+</button>
+                            </div>
+                        </td>
+
+                        <td class="subtotal" id="subtotal-@item.ProductId">
+                            @subtotal.ToString("n0")
+                        </td>
+
+                        <td>
+                            <a asp-route="removecart"
+                               asp-route-productid="@item.ProductId"
+                               class="btn btn-danger btn-sm">Xóa</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <!-- RIGHT TOTAL BOX -->
+    <div class="col-md-4">
+        <div class="card shadow-sm p-3">
+            <h4>Tổng cộng</h4>
+            <hr />
+
+            <p class="d-flex justify-content-between">
+                <span>Tổng tiền hàng:</span>
+                <strong id="total-price">0</strong>
+            </p>
+
+            <button class="btn btn-primary btn-lg btn-block mt-3"
+                    onclick="window.location.href='/checkout'">
+                Checkout
+            </button>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+    <script>
+        function updateTotal() {
+            let sum = 0;
+            $(".subtotal").each(function () {
+                let val = Number($(this).text().replace(/,/g, ""));
+                sum += val;
+            });
+
+            $("#total-price").text(sum.toLocaleString());
+        }
+
+        updateTotal();
+
+        // Click minus
+        $(".btn-minus").click(function () {
+            let id = $(this).data("id");//lay san pham
+            let input = $("#qty-" + id);//tim id
+            let val = Math.max(1, parseInt(input.val()) - 1);//tang san pham
+            input.val(val);//hien thi len man hinh
+            saveChange(id, val);
+        });
+
+        // Click plus
+        $(".btn-plus").click(function () {
+            let id = $(this).data("id");
+            let input = $("#qty-" + id);
+            let val = parseInt(input.val()) + 1;
+            input.val(val);
+            saveChange(id, val);
+        });
+
+        // Save to server using AJAX
+        function saveChange(productid, quantity) {
+            $.post("/updatecart", { productid, quantity }, function () {
+                location.reload();
+            });
+        }
+    </script>
+}
